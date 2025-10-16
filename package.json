@@ -1,0 +1,25 @@
+{
+  "name": "automationtest",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "test:e2e": "npx playwright test",
+    "test:e2e_userReg": "npx playwright test src/tests/userRegistration.spec.ts --project=e2e",
+    "test:searchProduct": "npx playwright test src/tests/searchProduct.spec.ts --project=e2e",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^24.8.0",
+    "csv-parse": "^6.1.0",
+    "typescript": "^5.5.3"
+  },
+  "private": true,
+  "dependencies": {
+    "dotenv": "^17.2.3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
